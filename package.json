@@ -14,7 +14,7 @@
     "@react-three/fiber": "^9.3.0",
     "framer-motion": "^12.23.22",
     "framer-motion-3d": "^12.4.13",
-    "next": "15.5.4",
+    "next": "15.5.9",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "three": "^0.180.0"
